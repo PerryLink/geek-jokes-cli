@@ -2,7 +2,7 @@
 
 ## 系统要求
 
-- **Python**: 3.8 或更高版本
+- **Python**: 3.10 或更高版本
 - **操作系统**: Windows, macOS, Linux
 - **包管理器**: pip 或 Poetry
 
@@ -14,13 +14,10 @@
 
 ```bash
 # 安装最新版本
-pip install geek-jokes-cli
-
-# 安装指定版本
-pip install geek-jokes-cli==0.1.0
+pip install git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # 升级到最新版本
-pip install --upgrade geek-jokes-cli
+pip install --upgrade git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ### 方式 2: 使用 Poetry (推荐开发者)
@@ -117,12 +114,12 @@ export PATH="$HOME/.local/bin:$PATH"
 
 ```bash
 # 使用 --user 标志安装到用户目录
-pip install --user geek-jokes-cli
+pip install --user git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ### 问题 3: Python 版本不兼容
 
-**原因**: Python 版本低于 3.8
+**原因**: Python 版本低于 3.10
 
 **解决方案**:
 
@@ -148,7 +145,7 @@ source venv/bin/activate  # Linux/macOS
 venv\Scripts\activate     # Windows
 
 # 在虚拟环境中安装
-pip install geek-jokes-cli
+pip install git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ## 开发环境设置
@@ -223,7 +220,7 @@ black src/
 
 ```bash
 # 使用 pip
-pip install --upgrade geek-jokes-cli
+pip install --upgrade git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # 使用 Poetry (开发环境)
 cd geek-jokes-cli
@@ -241,7 +238,7 @@ poetry install
 
 ```bash
 # 使用 PowerShell 或 Git Bash
-pip install geek-jokes-cli
+pip install git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # 如果遇到编码问题,设置环境变量
 $env:PYTHONIOENCODING="utf-8"
@@ -254,7 +251,7 @@ $env:PYTHONIOENCODING="utf-8"
 brew install python@3.11
 
 # 安装 geek-jokes-cli
-pip3 install geek-jokes-cli
+pip3 install git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ### Linux
@@ -263,15 +260,15 @@ pip3 install geek-jokes-cli
 # Ubuntu/Debian
 sudo apt update
 sudo apt install python3 python3-pip
-pip3 install geek-jokes-cli
+pip3 install git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # Fedora/RHEL
 sudo dnf install python3 python3-pip
-pip3 install geek-jokes-cli
+pip3 install git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # Arch Linux
 sudo pacman -S python python-pip
-pip install geek-jokes-cli
+pip install git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ## 获取帮助

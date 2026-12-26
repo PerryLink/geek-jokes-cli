@@ -4,7 +4,7 @@
 
 > 一个有趣的命令行工具,为程序员提供极客笑话,让编码更轻松!
 
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Poetry](https://img.shields.io/badge/poetry-managed-blue.svg)](https://python-poetry.org/)
 
@@ -24,10 +24,10 @@
 
 ```bash
 # Install via pip | 使用 pip 安装
-pip install geek-jokes-cli
+pip install git+https://github.com/PerryLink/geek-jokes-cli.git
 
 # Or use Poetry | 或使用 Poetry
-poetry add geek-jokes-cli
+poetry add git+https://github.com/PerryLink/geek-jokes-cli.git
 ```
 
 ---
@@ -146,7 +146,7 @@ geek-jokes-cli/
 ## 🛠️ Tech Stack | 技术栈
 
 ### Core Dependencies | 核心依赖
-- **Python 3.8+** - Programming language | 编程语言
+- **Python 3.10+** - Programming language | 编程语言
 - **Click 8.1+** - CLI framework | CLI 框架
 - **pyjokes 0.6+** - Joke data source | 笑话数据源
 - **rich 13.0+** - Terminal beautification | 终端美化

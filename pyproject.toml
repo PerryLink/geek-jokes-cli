@@ -8,19 +8,10 @@ readme = "README.md"
 homepage = "https://github.com/PerryLink/geek-jokes-cli"
 repository = "https://github.com/PerryLink/geek-jokes-cli"
 keywords = ["cli", "jokes", "geek", "humor", "terminal"]
-classifiers = [
-    "Development Status :: 4 - Beta",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-]
+classifiers = ["Development Status :: 4 - Beta", "Intended Audience :: Developers", "License :: OSI Approved :: Apache Software License", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.10", "Programming Language :: Python :: 3.11"]
 
 [tool.poetry.dependencies]
-python = "^3.8"
+python = "^3.10"
 pyjokes = "^0.6.0"
 click = "^8.1.0"
 rich = "^13.0.0"

@@ -33,7 +33,7 @@ If you encounter a bug or have a feature request, please create an issue on GitH
 
 ### Prerequisites | 前置要求
 
-- Python 3.8 or higher | Python 3.8 或更高版本
+- Python 3.10 or higher | Python 3.10 或更高版本
 - Poetry (for dependency management) | Poetry (用于依赖管理)
 - Git
 

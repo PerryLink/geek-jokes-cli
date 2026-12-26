@@ -2,7 +2,7 @@
 
 ## 1. 安装依赖
 
-确保你已经安装了 Python 3.8+ 和 Poetry。
+确保你已经安装了 Python 3.10+ 和 Poetry。
 
 ### 安装 Poetry (如果还没有安装)
 
